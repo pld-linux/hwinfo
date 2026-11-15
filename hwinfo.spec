@@ -5,12 +5,12 @@
 Summary:	hwinfo - the hardware detection tool used in SuSE Linux
 Summary(pl.UTF-8):	hwinfo - narzędzie do wykrywania sprzętu używane w SuSE Linuksie
 Name:		hwinfo
-Version:	21.82
+Version:	21.83
 Release:	1
 License:	GPL v2
 Group:		Applications/System
 Source0:	https://ftp.debian.org/debian/pool/main/h/hwinfo/%{name}_%{version}.orig.tar.gz
-# Source0-md5:	ef3df7f325fe4129f45314e647d1ef6b
+# Source0-md5:	9ea30ec348a38e502688c9d2226cb413
 URL:		https://packages.qa.debian.org/h/hwinfo.html
 BuildRequires:	flex
 %{?with_hal:BuildRequires:	hal-devel}
