@@ -32,7 +32,7 @@ hwinfo to narzędzie do wykrywania sprzętu używane w SuSE Linuksie.
 Summary:	Header files for hwinfo library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki hwinfo
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header files for hwinfo library.
@@ -76,12 +76,12 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_sbindir}/getsysinfo
 %attr(755,root,root) %{_sbindir}/hwinfo
 %attr(755,root,root) %{_sbindir}/mk_isdnhwdb
-%attr(755,root,root) %{_libdir}/libhd.so.*.*
-%attr(755,root,root) %ghost %{_libdir}/libhd.so.21
+%{_libdir}/libhd.so.*.*
+%ghost %{_libdir}/libhd.so.21
 %{_datadir}/%{name}
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libhd.so
+%{_libdir}/libhd.so
 %{_includedir}/hd.h
 %{_pkgconfigdir}/hwinfo.pc
